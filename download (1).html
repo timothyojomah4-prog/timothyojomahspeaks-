@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Downloads & Documents | Hon. Timothy Ojomah</title>
+
+  <style>
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f8f5;
+      color: #222;
+    }
+
+    .documents-section {
+      padding: 80px 20px;
+    }
+
+    .documents-container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    /* HEADER */
+
+    .documents-header {
+      text-align: center;
+      max-width: 750px;
+      margin: 0 auto 45px;
+    }
+
+    .documents-header span {
+      color: #198754;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .documents-header h1 {
+      font-size: 40px;
+      margin: 12px 0;
+    }
+
+    .documents-header p {
+      color: #666;
+      line-height: 1.7;
+    }
+
+
+    /* DOCUMENT LIST */
+
+    .documents-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+
+    .document-card {
+      background: #fff;
+      padding: 25px;
+
+      border-radius: 12px;
+
+      display: flex;
+      align-items: center;
+      gap: 20px;
+
+      box-shadow:
+        0 6px 20px rgba(0,0,0,0.07);
+
+      transition: 0.3s;
+    }
+
+    .document-card:hover {
+      transform: translateY(-4px);
+    }
+
+
+    /* PDF ICON */
+
+    .document-icon {
+      min-width: 60px;
+      height: 60px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      background: #fff0f0;
+      color: #dc3545;
+
+      border-radius: 10px;
+
+      font-size: 28px;
+    }
+
+
+    .document-info {
+      flex: 1;
+    }
+
+    .document-info h2 {
+      margin: 0 0 7px;
+      font-size: 18px;
+    }
+
+    .document-info p {
+      margin: 0;
+      color: #777;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+
+    /* DOWNLOAD BUTTON */
+
+    .download-btn {
+      display: inline-block;
+
+      padding: 10px 16px;
+
+      background: #198754;
+      color: white;
+
+      text-decoration: none;
+
+      border-radius: 6px;
+
+      font-size: 14px;
+      font-weight: bold;
+
+      white-space: nowrap;
+    }
+
+    .download-btn:hover {
+      background: #146c43;
+    }
+
+
+    /* CATEGORY */
+
+    .document-category {
+      display: inline-block;
+
+      margin-top: 8px;
+
+      color: #198754;
+
+      font-size: 11px;
+      font-weight: bold;
+
+      text-transform: uppercase;
+    }
+
+
+    /* MOBILE */
+
+    @media (max-width: 750px) {
+
+      .documents-section {
+        padding: 50px 15px;
+      }
+
+      .documents-header h1 {
+        font-size: 30px;
+      }
+
+      .documents-list {
+        grid-template-columns: 1fr;
+      }
+
+    }
+
+
+    @media (max-width: 500px) {
+
+      .document-card {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .document-info {
+        width: 100%;
+      }
+
+      .download-btn {
+        width: 100%;
+        text-align: center;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+
+<body>
+
+
+<section
+  class="documents-section"
+  id="documents">
+
+  <div class="documents-container">
+
+
+    <!-- HEADER -->
+
+    <div class="documents-header">
+
+      <span>
+        OFFICIAL RESOURCES
+      </span>
+
+      <h1>
+        Downloads & Documents
+      </h1>
+
+      <p>
+        Access official publications, agricultural reports, programmes,
+        guidelines, forms and other documents from the Office of Hon.
+        Timothy Ojomah, Commissioner for Agriculture and Food Security,
+        Kogi State.
+      </p>
+
+    </div>
+
+
+    <!-- DOCUMENTS -->
+
+    <div class="documents-list">
+
+
+      <!-- DOCUMENT 1 -->
+
+      <div class="document-card">
+
+        <div class="document-icon">
+          📄
+        </div>
+
+        <div class="document-info">
+
+          <h2>
+            Agricultural Development Programme
+          </h2>
+
+          <p>
+            Official agricultural development programme document.
+          </p>
+
+          <span class="document-category">
+            Programme
+          </span>
+
+        </div>
+
+        <a
+          href="documents/agricultural-development.pdf"
+          class="download-btn"
+          download>
+
+          Download
+
+        </a>
+
+      </div>
+
+
+      <!-- DOCUMENT 2 -->
+
+      <div class="document-card">
+
+        <div class="document-icon">
+          📄
+        </div>
+
+        <div class="document-info">
+
+          <h2>
+            Farmer Support Guidelines
+          </h2>
+
+          <p>
+            Guidelines for farmers participating in support programmes.
+          </p>
+
+          <span class="document-category">
+            Farmers
+          </span>
+
+        </div>
+
+        <a
+          href="documents/farmer-guidelines.pdf"
+          class="download-btn"
+          download>
+
+          Download
+
+        </a>
+
+      </div>
+
+
+      <!-- DOCUMENT 3 -->
+
+      <div class="document-card">
+
+        <div class="document-icon">
+          📄
+        </div>
+
+        <div class="document-info">
+
+          <h2>
+            Food Security Policy Document
+          </h2>
+
+          <p>
+            Information about food security initiatives and strategies.
+          </p>
+
+          <span class="document-category">
+            Food Security
+          </span>
+
+        </div>
+
+        <a
+          href="documents/food-security-policy.pdf"
+          class="download-btn"
+          download>
+
+          Download
+
+        </a>
+
+      </div>
+
+
+      <!-- DOCUMENT 4 -->
+
+      <div class="document-card">
+
+        <div class="document-icon">
+          📄
+        </div>
+
+        <div class="document-info">
+
+          <h2>
+            Agricultural Investment Guide
+          </h2>
+
+          <p>
+            Guide for agricultural investors and agribusiness stakeholders.
+          </p>
+
+          <span class="document-category">
+            Investment
+          </span>
+
+        </div>
+
+        <a
+          href="documents/agricultural-investment.pdf"
+          class="download-btn"
+          download>
+
+          Download
+
+        </a>
+
+      </div>
+
+
+      <!-- DOCUMENT 5 -->
+
+      <div class="document-card">
+
+        <div class="document-icon">
+          📄
+        </div>
+
+        <div class="document-info">
+
+          <h2>
+            Ministry Press Release
+          </h2>
+
+          <p>
+            Official press release and public information.
+          </p>
+
+          <span class="document-category">
+            Press Release
+          </span>
+
+        </div>
+
+        <a
+          href="documents/press-release.pdf"
+          class="download-btn"
+          download>
+
+          Download
+
+        </a>
+
+      </div>
+
+
+      <!-- DOCUMENT 6 -->
+
+      <div class="document-card">
+
+        <div class="document-icon">
+          📄
+        </div>
+
+        <div class="document-info">
+
+          <h2>
+            Agricultural Partnership Report
+          </h2>
+
+          <p>
+            Report on agricultural partnerships and development initiatives.
+          </p>
+
+          <span class="document-category">
+            Report
+          </span>
+
+        </div>
+
+        <a
+          href="documents/partnership-report.pdf"
+          class="download-btn"
+          download>
+
+          Download
+
+        </a>
+
+      </div>
+
+
+    </div>
+
+  </div>
+
+</section>
+
+</body>
+
+</html>

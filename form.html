@@ -1,0 +1,298 @@
+<section class="contact-form-section" id="contact-form">
+
+  <div class="contact-form-container">
+
+    <div class="contact-form-header">
+      <span>CONTACT US</span>
+      <h1>Send Us a Message</h1>
+      <p>
+        Have a question, suggestion or enquiry? Fill out the form below
+        and get in touch with the office of Hon. Timothy Ojomah.
+      </p>
+    </div>
+
+    <div class="contact-form-grid">
+
+      <!-- Contact Information -->
+      <div class="contact-details">
+
+        <h2>Get in Touch</h2>
+
+        <p>
+          We welcome enquiries, suggestions, feedback and messages from
+          farmers, agricultural stakeholders and members of the public.
+        </p>
+
+        <div class="contact-detail">
+          <span>📞</span>
+          <div>
+            <h3>Phone</h3>
+            <a href="tel:+2348066272720">
+              +234 806 627 2720
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <span>✉️</span>
+          <div>
+            <h3>Email</h3>
+            <a href="mailto:timothyojomah@gmail.com">
+              timothyojomah@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <span>🌾</span>
+          <div>
+            <h3>Office</h3>
+            <p>
+              Ministry of Agriculture and Food Security,
+              Kogi State.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- Form -->
+      <div class="form-box">
+
+        <form action="#" method="POST" id="contactForm">
+
+          <div class="input-group">
+            <label for="name">Full Name</label>
+
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your full name"
+              required
+            >
+          </div>
+
+
+          <div class="input-group">
+            <label for="email">Email Address</label>
+
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email address"
+              required
+            >
+          </div>
+
+
+          <div class="input-group">
+            <label for="phone">Phone Number</label>
+
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="Enter your phone number"
+            >
+          </div>
+
+
+          <div class="input-group">
+            <label for="subject">Subject</label>
+
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              placeholder="Enter message subject"
+              required
+            >
+          </div>
+
+
+          <div class="input-group">
+            <label for="message">Message</label>
+
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              placeholder="Write your message here..."
+              required
+            ></textarea>
+          </div>
+
+
+          <button type="submit">
+            Send Message
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<style>
+
+  .contact-form-section {
+    padding: 80px 20px;
+    background: #f5f8f5;
+    font-family: Arial, sans-serif;
+  }
+
+  .contact-form-container {
+    max-width: 1100px;
+    margin: auto;
+  }
+
+  .contact-form-header {
+    text-align: center;
+    margin-bottom: 45px;
+  }
+
+  .contact-form-header span {
+    color: #198754;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
+
+  .contact-form-header h1 {
+    font-size: 40px;
+    margin: 12px 0;
+    color: #222;
+  }
+
+  .contact-form-header p {
+    max-width: 700px;
+    margin: auto;
+    color: #666;
+    line-height: 1.7;
+  }
+
+  .contact-form-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 30px;
+  }
+
+  .contact-details,
+  .form-box {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  }
+
+  .contact-details h2 {
+    margin-top: 0;
+    color: #198754;
+  }
+
+  .contact-details > p {
+    color: #555;
+    line-height: 1.7;
+  }
+
+  .contact-detail {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    margin-top: 25px;
+  }
+
+  .contact-detail > span {
+    font-size: 27px;
+  }
+
+  .contact-detail h3 {
+    margin: 0 0 5px;
+  }
+
+  .contact-detail p {
+    margin: 0;
+    color: #666;
+    line-height: 1.5;
+  }
+
+  .contact-detail a {
+    color: #198754;
+    text-decoration: none;
+    word-break: break-word;
+  }
+
+  .input-group {
+    margin-bottom: 20px;
+  }
+
+  .input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+  }
+
+  .input-group input,
+  .input-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+    box-sizing: border-box;
+  }
+
+  .input-group input:focus,
+  .input-group textarea:focus {
+    border-color: #198754;
+  }
+
+  .input-group textarea {
+    resize: vertical;
+  }
+
+  .form-box button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #198754;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  .form-box button:hover {
+    background: #146c43;
+  }
+
+  @media (max-width: 800px) {
+
+    .contact-form-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .contact-form-header h1 {
+      font-size: 30px;
+    }
+
+    .contact-details,
+    .form-box {
+      padding: 28px 22px;
+    }
+
+  }
+
+</style>

@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>News & Updates | Hon. Timothy Ojomah</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f8f5;
+      color: #222;
+    }
+
+    /* =========================
+       MENU
+    ========================= */
+
+    .main-menu {
+      background: #1b7f3a;
+      padding: 15px 10px;
+    }
+
+    .menu-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .menu-container a {
+      color: white;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: bold;
+      padding: 10px 13px;
+      border-radius: 6px;
+    }
+
+    .menu-container a:hover {
+      background: rgba(255,255,255,0.2);
+    }
+
+    /* =========================
+       NEWS HEADER
+    ========================= */
+
+    .news-section {
+      padding: 70px 20px;
+    }
+
+    .news-container {
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .news-header {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 50px;
+    }
+
+    .news-label {
+      color: #198754;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .news-header h1 {
+      font-size: 42px;
+      margin: 12px 0;
+    }
+
+    .news-header p {
+      color: #666;
+      line-height: 1.8;
+      font-size: 17px;
+    }
+
+    /* =========================
+       NEWS GRID
+    ========================= */
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .news-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 7px 25px rgba(0,0,0,0.08);
+    }
+
+    .news-image {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .news-content {
+      padding: 25px;
+    }
+
+    .news-date {
+      color: #198754;
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .news-content h2 {
+      font-size: 21px;
+      margin: 0 0 12px;
+      line-height: 1.4;
+    }
+
+    .news-content p {
+      color: #666;
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    /* =========================
+       SHARE BUTTONS
+    ========================= */
+
+    .share-title {
+      margin-top: 20px;
+      margin-bottom: 10px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .share-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .share-buttons a {
+      display: inline-block;
+      padding: 8px 12px;
+      border-radius: 6px;
+      color: white;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .whatsapp {
+      background: #25D366;
+    }
+
+    .facebook {
+      background: #1877F2;
+    }
+
+    .twitter {
+      background: #000000;
+    }
+
+    /* =========================
+       BOTTOM
+    ========================= */
+
+    .news-bottom {
+      margin-top: 60px;
+      padding: 40px 25px;
+      background: white;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 7px 25px rgba(0,0,0,0.08);
+    }
+
+    .news-bottom h2 {
+      color: #198754;
+    }
+
+    .news-bottom p {
+      color: #666;
+      line-height: 1.7;
+    }
+
+    .contact-button {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 13px 25px;
+      background: #198754;
+      color: white;
+      text-decoration: none;
+      border-radius: 7px;
+      font-weight: bold;
+    }
+
+    /* =========================
+       MOBILE
+    ========================= */
+
+    @media (max-width: 900px) {
+
+      .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+    }
+
+    @media (max-width: 600px) {
+
+      .news-section {
+        padding: 50px 15px;
+      }
+
+      .news-header h1 {
+        font-size: 30px;
+      }
+
+      .news-grid {
+        grid-template-columns: 1fr;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+
+<!-- =========================
+     MENU
+========================= -->
+
+<nav class="main-menu">
+
+  <div class="menu-container">
+
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="biography.html">Biography</a>
+    <a href="mission-vision.html">Mission & Vision</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="project.html">Projects</a>
+    <a href="service.html">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="video.html">Videos</a>
+    <a href="news.html">News</a>
+    <a href="contact.html">Contact</a>
+
+  </div>
+
+</nav>
+
+
+<!-- =========================
+     NEWS
+========================= -->
+
+<section class="news-section">
+
+  <div class="news-container">
+
+    <div class="news-header">
+
+      <span class="news-label">
+        LATEST UPDATES
+      </span>
+
+      <h1>News & Updates</h1>
+
+      <p>
+        Stay informed about agricultural programmes, farmer engagements,
+        activities, achievements and developments from the Office of
+        Hon. Timothy Ojomah.
+      </p>
+
+    </div>
+
+
+    <div class="news-grid">
+
+
+      <!-- =========================
+           NEWS 1
+      ========================== -->
+
+      <article class="news-card">
+
+        <img
+          src="images/news-1.jpg"
+          alt="Agricultural development activity"
+          class="news-image"
+        >
+
+        <div class="news-content">
+
+          <div class="news-date">
+            AUGUST 19, 2026
+          </div>
+
+          <h2>
+            Strengthening Agricultural Development in Kogi State
+          </h2>
+
+          <p>
+            The Office of the Commissioner for Agriculture and Food Security
+            continues to work with farmers and agricultural stakeholders to
+            strengthen food production and promote sustainable agriculture
+            across Kogi State.
+          </p>
+
+          <div class="share-title">
+            Share this news
+          </div>
+
+          <div class="share-buttons">
+
+            <a
+              class="whatsapp"
+              href="https://wa.me/?text=Strengthening%20Agricultural%20Development%20in%20Kogi%20State"
+              target="_blank">
+              WhatsApp
+            </a>
+
+            <a
+              class="facebook"
+              href="https://www.facebook.com/sharer/sharer.php?u=https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/news.html"
+              target="_blank">
+              Facebook
+            </a>
+
+            <a
+              class="twitter"
+              href="https://twitter.com/intent/tweet?text=Strengthening%20Agricultural%20Development%20in%20Kogi%20State"
+              target="_blank">
+              X
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- =========================
+           NEWS 2
+      ========================== -->
+
+      <article class="news-card">
+
+        <img
+          src="images/news-2.jpg"
+          alt="Farmers engagement"
+          class="news-image"
+        >
+
+        <div class="news-content">
+
+          <div class="news-date">
+            AUGUST 2026
+          </div>
+
+          <h2>
+            Engagement with Farmers and Agricultural Stakeholders
+          </h2>
+
+          <p>
+            Continued engagement with farmers and stakeholders remains a
+            key part of efforts to understand challenges, identify
+            opportunities and support agricultural productivity.
+          </p>
+
+          <div class="share-title">
+            Share this news
+          </div>
+
+          <div class="share-buttons">
+
+            <a
+              class="whatsapp"
+              href="https://wa.me/?text=Engagement%20with%20Farmers%20and%20Agricultural%20Stakeholders"
+              target="_blank">
+              WhatsApp
+            </a>
+
+            <a
+              class="facebook"
+              href="https://www.facebook.com/sharer/sharer.php?u=https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/news.html"
+              target="_blank">
+              Facebook
+            </a>
+
+            <a
+              class="twitter"
+              href="https://twitter.com/intent/tweet?text=Engagement%20with%20Farmers%20and%20Agricultural%20Stakeholders"
+              target="_blank">
+              X
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- =========================
+           NEWS 3
+      ========================== -->
+
+      <article class="news-card">
+
+        <img
+          src="images/news-3.jpg"
+          alt="Food security programme"
+          class="news-image"
+        >
+
+        <div class="news-content">
+
+          <div class="news-date">
+            AUGUST 2026
+          </div>
+
+          <h2>
+            Promoting Food Security and Sustainable Food Production
+          </h2>
+
+          <p>
+            Initiatives aimed at improving food production and strengthening
+            food security remain an important part of agricultural development
+            efforts across the state.
+          </p>
+
+          <div class="share-title">
+            Share this news
+          </div>
+
+          <div class="share-buttons">
+
+            <a
+              class="whatsapp"
+              href="https://wa.me/?text=Promoting%20Food%20Security%20and%20Sustainable%20Food%20Production"
+              target="_blank">
+              WhatsApp
+            </a>
+
+            <a
+              class="facebook"
+              href="https://www.facebook.com/sharer/sharer.php?u=https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY/news.html"
+              target="_blank">
+              Facebook
+            </a>
+
+            <a
+              class="twitter"
+              href="https://twitter.com/intent/tweet?text=Promoting%20Food%20Security%20and%20Sustainable%20Food%20Production"
+              target="_blank">
+              X
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+
+    <!-- =========================
+         BOTTOM
+    ========================= -->
+
+    <div class="news-bottom">
+
+      <h2>Stay Connected</h2>
+
+      <p>
+        Follow our activities and stay updated on agricultural programmes,
+        farmer support initiatives and other developments.
+      </p>
+
+      <a href="contact.html" class="contact-button">
+        Contact the Office
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>News & Updates | Hon. Timothy Ojomah</title>
+
+  <style>
+    /* =========================================
+       MAIN MENU
+    ========================================= */
+
+    .main-menu {
+      background: #1b7f3a;
+      padding: 15px 10px;
+      font-family: Arial, sans-serif;
+    }
+
+    .menu-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .menu-container a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      padding: 10px 14px;
+      border-radius: 6px;
+    }
+
+    .menu-container a:hover {
+      background: rgba(255,255,255,0.2);
+    }
+
+    /* =========================================
+       NEWS SECTION
+    ========================================= */
+
+    .news-section {
+      padding: 75px 20px;
+      background: #f5f8f5;
+      font-family: Arial, sans-serif;
+    }
+
+    .news-container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .news-header {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .news-label {
+      color: #198754;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .news-header h1 {
+      font-size: 40px;
+      margin: 12px 0;
+      color: #222;
+    }
+
+    .news-header p {
+      max-width: 750px;
+      margin: auto;
+      color: #666;
+      line-height: 1.7;
+      font-size: 17px;
+    }
+
+    /* =========================================
+       NEWS CARDS
+    ========================================= */
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .news-card {
+      background: #ffffff;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 7px 25px rgba(0,0,0,0.08);
+    }
+
+    .news-image {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .news-content {
+      padding: 22px;
+    }
+
+    .news-date {
+      color: #198754;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .news-content h2 {
+      font-size: 20px;
+      color: #222;
+      margin: 10px 0;
+    }
+
+    .news-content p {
+      color: #666;
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    .news-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 18px;
+      background: #198754;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .news-btn:hover {
+      background: #146c43;
+    }
+
+    /* =========================================
+       NEWSLETTER
+    ========================================= */
+
+    .newsletter-section {
+      padding: 70px 20px;
+      background: #198754;
+      font-family: Arial, sans-serif;
+    }
+
+    .newsletter-container {
+      max-width: 1000px;
+      margin: auto;
+
+      display: flex;
+      align-items: center;
+      gap: 35px;
+
+      background: #ffffff;
+      padding: 45px;
+
+      border-radius: 18px;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+    }
+
+    .newsletter-icon {
+      min-width: 80px;
+      height: 80px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      background: #eef8f1;
+      border-radius: 50%;
+
+      font-size: 35px;
+    }
+
+    .newsletter-content {
+      width: 100%;
+    }
+
+    .newsletter-label {
+      color: #198754;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .newsletter-content h2 {
+      margin: 10px 0;
+      font-size: 32px;
+      color: #222;
+    }
+
+    .newsletter-content p {
+      color: #666;
+      line-height: 1.7;
+      margin-bottom: 25px;
+    }
+
+    .newsletter-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr auto;
+      gap: 10px;
+    }
+
+    .newsletter-form input {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #ddd;
+      border-radius: 7px;
+      font-size: 15px;
+      outline: none;
+      box-sizing: border-box;
+    }
+
+    .newsletter-form input:focus {
+      border-color: #198754;
+    }
+
+    .newsletter-form button {
+      padding: 14px 22px;
+      background: #198754;
+      color: white;
+      border: none;
+      border-radius: 7px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .newsletter-form button:hover {
+      background: #146c43;
+    }
+
+    .newsletter-message {
+      margin-top: 15px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .newsletter-content small {
+      display: block;
+      margin-top: 15px;
+      color: #888;
+    }
+
+    /* =========================================
+       TABLET
+    ========================================= */
+
+    @media (max-width: 900px) {
+
+      .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .newsletter-form {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .newsletter-form button {
+        grid-column: 1 / -1;
+      }
+
+    }
+
+    /* =========================================
+       MOBILE
+    ========================================= */
+
+    @media (max-width: 600px) {
+
+      .menu-container {
+        justify-content: flex-start;
+        gap: 5px;
+      }
+
+      .menu-container a {
+        font-size: 14px;
+        padding: 8px 10px;
+      }
+
+      .news-section {
+        padding: 50px 15px;
+      }
+
+      .news-header h1 {
+        font-size: 30px;
+      }
+
+      .news-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .newsletter-section {
+        padding: 45px 15px;
+      }
+
+      .newsletter-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+      }
+
+      .newsletter-icon {
+        min-width: 65px;
+        height: 65px;
+        font-size: 28px;
+      }
+
+      .newsletter-content h2 {
+        font-size: 27px;
+      }
+
+      .newsletter-form {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .newsletter-form input,
+      .newsletter-form button {
+        width: 100%;
+      }
+
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- =========================================
+     WEBSITE MENU
+========================================= -->
+
+<nav class="main-menu">
+  <div class="menu-container">
+
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="biography.html">Biography</a>
+    <a href="mission-vision.html">Mission & Vision</a>
+    <a href="project.html">Projects</a>
+    <a href="service.html">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="video.html">Videos</a>
+    <a href="news.html">News</a>
+    <a href="contact.html">Contact</a>
+
+  </div>
+</nav>
+
+
+<!-- =========================================
+     NEWS & UPDATES
+========================================= -->
+
+<section class="news-section">
+
+  <div class="news-container">
+
+    <div class="news-header">
+
+      <span class="news-label">
+        NEWS & UPDATES
+      </span>
+
+      <h1>Latest Agricultural News</h1>
+
+      <p>
+        Stay informed about agricultural programmes, farmer-support
+        initiatives, partnerships, activities and developments from the
+        Office of Hon. Timothy Ojomah.
+      </p>
+
+    </div>
+
+
+    <div class="news-grid">
+
+
+      <!-- NEWS 1 -->
+
+      <div class="news-card">
+
+        <img
+          src="images/project-farm-inputs.jpg"
+          class="news-image"
+          alt="Agricultural inputs distribution"
+        >
+
+        <div class="news-content">
+
+          <span class="news-date">
+            AGRICULTURAL DEVELOPMENT
+          </span>
+
+          <h2>
+            Supporting Farmers with Agricultural Inputs
+          </h2>
+
+          <p>
+            Updates on initiatives aimed at supporting farmers with
+            agricultural inputs and equipment to improve production.
+          </p>
+
+          <a href="project.html" class="news-btn">
+            Read More
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- NEWS 2 -->
+
+      <div class="news-card">
+
+        <img
+          src="images/project-cashew.jpg"
+          class="news-image"
+          alt="Cashew farmers engagement"
+        >
+
+        <div class="news-content">
+
+          <span class="news-date">
+            CASHEW DEVELOPMENT
+          </span>
+
+          <h2>
+            Engagement with Cashew Farmers
+          </h2>
+
+          <p>
+            Updates on engagements with cashew farmers and stakeholders
+            focused on production, processing and value-chain development.
+          </p>
+
+          <a href="project.html" class="news-btn">
+            Read More
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- NEWS 3 -->
+
+      <div class="news-card">
+
+        <img
+          src="images/project-brazil.jpg"
+          class="news-image"
+          alt="Brazil agricultural partnership"
+        >
+
+        <div class="news-content">
+
+          <span class="news-date">
+            INTERNATIONAL PARTNERSHIP
+          </span>
+
+          <h2>
+            Agricultural Partnership & Innovation
+          </h2>
+
+          <p>
+            Exploring partnerships, technology, knowledge exchange and
+            investment opportunities for agricultural development.
+          </p>
+
+          <a href="project.html" class="news-btn">
+            Read More
+          </a>
+
+        </div>
+
+      </div>
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================
+     NEWSLETTER SUBSCRIPTION
+========================================= -->
+
+<section class="newsletter-section">
+
+  <div class="newsletter-container">
+
+    <div class="newsletter-icon">
+      ✉️
+    </div>
+
+    <div class="newsletter-content">
+
+      <span class="newsletter-label">
+        STAY INFORMED
+      </span>
+
+      <h2>Subscribe to Our Newsletter</h2>
+
+      <p>
+        Subscribe to receive the latest news, agricultural programmes,
+        farmer-support initiatives, events and updates from the Office of
+        Hon. Timothy Ojomah.
+      </p>
+
+      <form
+        class="newsletter-form"
+        id="newsletterForm"
+      >
+
+        <input
+          type="text"
+          id="subscriberName"
+          name="name"
+          placeholder="Your Name"
+          required
+        >
+
+        <input
+          type="email"
+          id="subscriberEmail"
+          name="email"
+          placeholder="Your Email Address"
+          required
+        >
+
+        <button type="submit">
+          Subscribe
+        </button>
+
+      </form>
+
+      <div
+        id="newsletterMessage"
+        class="newsletter-message">
+      </div>
+
+      <small>
+        We respect your privacy. You can unsubscribe at any time.
+      </small>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<script>
+
+  document
+    .getElementById("newsletterForm")
+    .addEventListener("submit", function(event) {
+
+      event.preventDefault();
+
+      const name =
+        document.getElementById("subscriberName").value;
+
+      const email =
+        document.getElementById("subscriberEmail").value;
+
+      const message =
+        `Hello, I want to subscribe to the newsletter.
+
+Name: ${name}
+Email: ${email}`;
+
+      const whatsappURL =
+        "https://wa.me/2348066272720?text=" +
+        encodeURIComponent(message);
+
+      window.open(
+        whatsappURL,
+        "_blank"
+      );
+
+      document
+        .getElementById("newsletterMessage")
+        .innerHTML =
+        "Thank you for subscribing!";
+
+      document
+        .getElementById("newsletterForm")
+        .reset();
+
+    });
+
+</script>
+
+</body>
+</html>

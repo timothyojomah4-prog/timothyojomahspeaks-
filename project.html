@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects & Achievements | Hon. Timothy Ojomah</title>
+
+  <style>
+    /* =========================================
+       MAIN MENU
+    ========================================= */
+
+    .main-menu {
+      background: #1b7f3a;
+      padding: 15px 10px;
+      font-family: Arial, sans-serif;
+    }
+
+    .menu-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .menu-container a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      padding: 10px 14px;
+      border-radius: 6px;
+    }
+
+    .menu-container a:hover {
+      background: rgba(255,255,255,0.2);
+    }
+
+    /* =========================================
+       PROJECTS SECTION
+    ========================================= */
+
+    .projects-section {
+      padding: 80px 20px;
+      background: #f5f8f5;
+      font-family: Arial, sans-serif;
+    }
+
+    .projects-container {
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .projects-header {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 50px;
+    }
+
+    .projects-label {
+      color: #198754;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .projects-header h1 {
+      font-size: 42px;
+      margin: 12px 0;
+      color: #222;
+    }
+
+    .projects-header p {
+      color: #666;
+      line-height: 1.8;
+      font-size: 17px;
+    }
+
+    /* =========================================
+       PROJECT GRID
+    ========================================= */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+
+      box-shadow:
+        0 8px 25px rgba(0,0,0,0.08);
+
+      transition: 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-7px);
+    }
+
+    /* =========================================
+       PROJECT IMAGE
+    ========================================= */
+
+    .project-image {
+      position: relative;
+      height: 240px;
+      overflow: hidden;
+    }
+
+    .project-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+
+      transition: transform 0.4s ease;
+    }
+
+    .project-card:hover .project-image img {
+      transform: scale(1.08);
+    }
+
+    /* =========================================
+       PROJECT CATEGORY
+    ========================================= */
+
+    .project-category {
+      position: absolute;
+      left: 15px;
+      top: 15px;
+
+      background: #198754;
+      color: white;
+
+      padding: 7px 12px;
+
+      border-radius: 5px;
+
+      font-size: 11px;
+      font-weight: bold;
+    }
+
+    /* =========================================
+       PROJECT CONTENT
+    ========================================= */
+
+    .project-content {
+      padding: 25px;
+    }
+
+    .project-content h2 {
+      font-size: 21px;
+      margin: 0 0 12px;
+      color: #222;
+    }
+
+    .project-content p {
+      color: #666;
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    /* =========================================
+       BUTTON
+    ========================================= */
+
+    .project-btn {
+      display: inline-block;
+
+      margin-top: 12px;
+
+      padding: 11px 18px;
+
+      background: #198754;
+      color: white;
+
+      text-decoration: none;
+
+      border-radius: 6px;
+
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .project-btn:hover {
+      background: #146c43;
+    }
+
+    /* =========================================
+       ACHIEVEMENTS
+    ========================================= */
+
+    .achievement-section {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-top: 55px;
+    }
+
+    .achievement-card {
+      text-align: center;
+      background: white;
+      padding: 30px 20px;
+      border-radius: 12px;
+
+      box-shadow:
+        0 6px 20px rgba(0,0,0,0.07);
+    }
+
+    .achievement-icon {
+      font-size: 35px;
+    }
+
+    .achievement-card h3 {
+      margin: 12px 0 7px;
+      color: #198754;
+    }
+
+    .achievement-card p {
+      color: #666;
+      font-size: 14px;
+    }
+
+    /* =========================================
+       TABLET
+    ========================================= */
+
+    @media (max-width: 900px) {
+
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .achievement-section {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+    }
+
+    /* =========================================
+       MOBILE
+    ========================================= */
+
+    @media (max-width: 600px) {
+
+      .main-menu {
+        padding: 12px 8px;
+      }
+
+      .menu-container {
+        justify-content: flex-start;
+        gap: 5px;
+      }
+
+      .menu-container a {
+        font-size: 14px;
+        padding: 8px 10px;
+      }
+
+      .projects-section {
+        padding: 50px 15px;
+      }
+
+      .projects-header h1 {
+        font-size: 30px;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .achievement-section {
+        grid-template-columns: 1fr;
+      }
+
+      .project-image {
+        height: 230px;
+      }
+
+      .project-content {
+        padding: 22px;
+      }
+
+      .project-btn {
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+      }
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- =========================================
+       WEBSITE MENU
+  ========================================= -->
+
+  <nav class="main-menu">
+    <div class="menu-container">
+
+      <a href="index.html">Home</a>
+
+      <a href="about.html">About</a>
+
+      <a href="biography.html">Biography</a>
+
+      <a href="mission-vision.html">Mission & Vision</a>
+
+      <a href="project.html">Projects</a>
+
+      <a href="service.html">Services</a>
+
+      <a href="gallery.html">Gallery</a>
+
+      <a href="video.html">Videos</a>
+
+      <a href="news.html">News</a>
+
+      <a href="contact.html">Contact</a>
+
+    </div>
+  </nav>
+
+
+  <!-- =========================================
+       PROJECTS & ACHIEVEMENTS
+  ========================================= -->
+
+  <section class="projects-section" id="projects">
+
+    <div class="projects-container">
+
+      <!-- HEADER -->
+
+      <div class="projects-header">
+
+        <span class="projects-label">
+          AGRICULTURAL DEVELOPMENT
+        </span>
+
+        <h1>Projects & Achievements</h1>
+
+        <p>
+          Highlights of agricultural programmes, farmer-support initiatives,
+          partnerships and activities aimed at strengthening agriculture and
+          food security across Kogi State.
+        </p>
+
+      </div>
+
+
+      <!-- PROJECTS GRID -->
+
+      <div class="projects-grid">
+
+
+        <!-- PROJECT 1 -->
+
+        <div class="project-card">
+
+          <div class="project-image">
+
+            <img
+              src="images/project-farm-inputs.jpg"
+              alt="Distribution of agricultural inputs to farmers"
+            >
+
+            <span class="project-category">
+              FARMER SUPPORT
+            </span>
+
+          </div>
+
+          <div class="project-content">
+
+            <h2>
+              Agricultural Inputs Distribution
+            </h2>
+
+            <p>
+              Supporting farmers with essential agricultural inputs and
+              equipment to improve farm productivity and strengthen food
+              production across Kogi State.
+            </p>
+
+            <a href="farmers.html" class="project-btn">
+              Read More
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- PROJECT 2 -->
+
+        <div class="project-card">
+
+          <div class="project-image">
+
+            <img
+              src="images/project-cashew.jpg"
+              alt="Meeting with cashew farmers"
+            >
+
+            <span class="project-category">
+              CASHEW DEVELOPMENT
+            </span>
+
+          </div>
+
+          <div class="project-content">
+
+            <h2>
+              Cashew Farmers Engagement
+            </h2>
+
+            <p>
+              Engagement with cashew farmers and stakeholders to discuss
+              improved production, processing, marketing and value-chain
+              development.
+            </p>
+
+            <a href="cashew-farmers.html" class="project-btn">
+              Read More
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- PROJECT 3 -->
+
+        <div class="project-card">
+
+          <div class="project-image">
+
+            <img
+              src="images/project-brazil.jpg"
+              alt="Agricultural partnership mission to Brazil"
+            >
+
+            <span class="project-category">
+              INTERNATIONAL PARTNERSHIP
+            </span>
+
+          </div>
+
+          <div class="project-content">
+
+            <h2>
+              Brazil Agricultural Partnership
+            </h2>
+
+            <p>
+              Exploring agricultural partnerships, knowledge exchange,
+              technology and investment opportunities to support agricultural
+              development in Kogi State.
+            </p>
+
+            <a href="brazil.html" class="project-btn">
+              Read More
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- PROJECT 4 -->
+
+        <div class="project-card">
+
+          <div class="project-image">
+
+            <img
+              src="images/project-food-security.jpg"
+              alt="Food security programme"
+            >
+
+            <span class="project-category">
+              FOOD SECURITY
+            </span>
+
+          </div>
+
+          <div class="project-content">
+
+            <h2>
+              Food Security Initiatives
+            </h2>
+
+            <p>
+              Promoting increased food production and supporting programmes
+              designed to improve food availability and agricultural
+              sustainability.
+            </p>
+
+            <a href="food-security.html" class="project-btn">
+              Read More
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- PROJECT 5 -->
+
+        <div class="project-card">
+
+          <div class="project-image">
+
+            <img
+              src="images/project-youth.jpg"
+              alt="Youth agricultural empowerment"
+            >
+
+            <span class="project-category">
+              YOUTH EMPOWERMENT
+            </span>
+
+          </div>
+
+          <div class="project-content">
+
+            <h2>
+              Youth in Agriculture
+            </h2>
+
+            <p>
+              Encouraging young people to participate in agriculture through
+              skills development, agricultural opportunities and value-chain
+              participation.
+            </p>
+
+            <a href="youth-agriculture.html" class="project-btn">
+              Read More
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- PROJECT 6 -->
+
+        <div class="project-card">
+
+          <div class="project-image">
+
+            <img
+              src="images/project-women.jpg"
+              alt="Women farmers agricultural programme"
+            >
+
+            <span class="project-category">
+              WOMEN FARMERS
+            </span>
+
+          </div>
+
+          <div class="project-content">
+
+            <h2>
+              Women in Agriculture
+            </h2>
+
+            <p>
+              Supporting women farmers and encouraging their participation in
+              agricultural production, processing and agribusiness.
+            </p>
+
+            <a href="women-agriculture.html" class="project-btn">
+              Read More
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- =========================================
+           ACHIEVEMENTS
+      ========================================= -->
+
+      <div class="achievement-section">
+
+        <div class="achievement-card">
+
+          <span class="achievement-icon">🌾</span>
+
+          <h3>Farmer Support</h3>
+
+          <p>
+            Agricultural support programmes
+          </p>
+
+        </div>
+
+
+        <div class="achievement-card">
+
+          <span class="achievement-icon">🤝</span>
+
+          <h3>Partnerships</h3>
+
+          <p>
+            Collaboration with agricultural stakeholders
+          </p>
+
+        </div>
+
+
+        <div class="achievement-card">
+
+          <span class="achievement-icon">🚜</span>
+
+          <h3>Farm Development</h3>
+
+          <p>
+            Supporting improved agricultural production
+          </p>
+
+        </div>
+
+
+        <div class="achievement-card">
+
+          <span class="achievement-icon">🍚</span>
+
+          <h3>Food Security</h3>
+
+          <p>
+            Promoting sustainable food production
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>

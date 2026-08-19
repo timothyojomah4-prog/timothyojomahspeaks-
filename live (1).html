@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Live Streaming | Hon. Timothy Ojomah</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f8f5;
+      color: #222;
+    }
+
+    .live-section {
+      padding: 70px 20px;
+    }
+
+    .live-container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .live-header {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .live-label {
+      display: inline-block;
+      background: #dc3545;
+      color: white;
+      padding: 7px 15px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      animation: pulse 1.5s infinite;
+    }
+
+    .live-header h1 {
+      font-size: 40px;
+      margin: 18px 0 10px;
+    }
+
+    .live-header p {
+      color: #666;
+      line-height: 1.7;
+    }
+
+    .live-player {
+      background: #000;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+    }
+
+    .live-player iframe {
+      display: block;
+      width: 100%;
+      height: 600px;
+      border: none;
+    }
+
+    .live-info {
+      background: white;
+      padding: 30px;
+      margin-top: 25px;
+      border-radius: 15px;
+      box-shadow: 0 6px 25px rgba(0,0,0,0.07);
+    }
+
+    .live-info h2 {
+      color: #198754;
+      margin-bottom: 12px;
+    }
+
+    .live-info p {
+      color: #555;
+      line-height: 1.8;
+    }
+
+    .live-status {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+
+    .status-dot {
+      width: 12px;
+      height: 12px;
+      background: #dc3545;
+      border-radius: 50%;
+      animation: pulse 1.5s infinite;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 25px;
+      flex-wrap: wrap;
+    }
+
+    .social-links a {
+      padding: 12px 20px;
+      border-radius: 7px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .youtube {
+      background: #ff0000;
+    }
+
+    .facebook {
+      background: #1877f2;
+    }
+
+    .website {
+      background: #198754;
+    }
+
+    @keyframes pulse {
+      0% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.5;
+        transform: scale(1.08);
+      }
+
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    @media (max-width: 700px) {
+
+      .live-section {
+        padding: 45px 15px;
+      }
+
+      .live-header h1 {
+        font-size: 30px;
+      }
+
+      .live-player iframe {
+        height: 300px;
+      }
+
+      .live-info {
+        padding: 25px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<section class="live-section" id="live">
+
+  <div class="live-container">
+
+    <div class="live-header">
+
+      <span class="live-label">
+        🔴 LIVE
+      </span>
+
+      <h1>Live Streaming</h1>
+
+      <p>
+        Watch live events, agricultural programmes, farmer engagements,
+        meetings and activities involving Hon. Timothy Ojomah.
+      </p>
+
+    </div>
+
+
+    <!-- LIVE VIDEO PLAYER -->
+
+    <div class="live-player">
+
+      <!--
+        REPLACE THE YOUTUBE VIDEO ID BELOW.
+
+        Example:
+        https://www.youtube.com/watch?v=ABC123
+
+        Replace VIDEO_ID with ABC123
+      -->
+
+      <iframe
+        src="https://www.youtube.com/embed/VIDEO_ID?autoplay=0"
+        title="Hon. Timothy Ojomah Live Stream"
+        allow="accelerometer; autoplay; clipboard-write;
+        encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+
+    </div>
+
+
+    <!-- LIVE INFORMATION -->
+
+    <div class="live-info">
+
+      <h2>Hon. Timothy Ojomah Live</h2>
+
+      <p>
+        Welcome to the official live streaming platform of Hon. Timothy
+        Ojomah, Commissioner for Agriculture and Food Security, Kogi State.
+        This platform provides access to live events, agricultural
+        engagements, farmer meetings, policy discussions and other important
+        activities.
+      </p>
+
+      <div class="live-status">
+
+        <span class="status-dot"></span>
+
+        <span>
+          Live broadcast status
+        </span>
+
+      </div>
+
+    </div>
+
+
+    <!-- SOCIAL MEDIA -->
+
+    <div class="social-links">
+
+      <a
+        href="#"
+        class="youtube"
+        target="_blank">
+        ▶ YouTube
+      </a>
+
+      <a
+        href="#"
+        class="facebook"
+        target="_blank">
+        f Facebook
+      </a>
+
+      <a
+        href="contact.html"
+        class="website">
+        Contact Us
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Admin Dashboard | Timothy Ojomah</title>
+
+  <style>
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7f5;
+      color: #222;
+    }
+
+    /* =========================
+       SIDEBAR
+    ========================= */
+
+    .sidebar {
+      position: fixed;
+      left: 0;
+      top: 0;
+
+      width: 250px;
+      height: 100vh;
+
+      background: #198754;
+      color: white;
+
+      padding: 25px 15px;
+
+      z-index: 1000;
+    }
+
+    .admin-logo {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .admin-logo h2 {
+      font-size: 19px;
+    }
+
+    .admin-logo p {
+      font-size: 11px;
+      margin-top: 5px;
+      opacity: 0.85;
+    }
+
+    .sidebar a {
+      display: block;
+
+      color: white;
+      text-decoration: none;
+
+      padding: 13px 15px;
+
+      margin-bottom: 5px;
+
+      border-radius: 7px;
+    }
+
+    .sidebar a:hover,
+    .sidebar a.active {
+      background: rgba(255,255,255,0.18);
+    }
+
+
+    /* =========================
+       MAIN CONTENT
+    ========================= */
+
+    .main {
+      margin-left: 250px;
+      padding: 30px;
+    }
+
+
+    /* TOP BAR */
+
+    .topbar {
+      background: white;
+
+      padding: 20px 25px;
+
+      border-radius: 10px;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      margin-bottom: 25px;
+
+      box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    }
+
+    .topbar h1 {
+      font-size: 25px;
+    }
+
+    .admin-name {
+      color: #198754;
+      font-weight: bold;
+    }
+
+
+    /* =========================
+       STATISTICS
+    ========================= */
+
+    .stats {
+      display: grid;
+
+      grid-template-columns:
+        repeat(4, 1fr);
+
+      gap: 20px;
+
+      margin-bottom: 30px;
+    }
+
+    .stat-card {
+      background: white;
+
+      padding: 25px;
+
+      border-radius: 10px;
+
+      box-shadow:
+        0 5px 20px rgba(0,0,0,0.06);
+    }
+
+    .stat-card span {
+      font-size: 30px;
+    }
+
+    .stat-card h2 {
+      margin-top: 10px;
+      color: #198754;
+    }
+
+    .stat-card p {
+      color: #777;
+      margin-top: 5px;
+    }
+
+
+    /* =========================
+       NEWS FORM
+    ========================= */
+
+    .dashboard-card {
+      background: white;
+
+      padding: 30px;
+
+      border-radius: 10px;
+
+      box-shadow:
+        0 5px 20px rgba(0,0,0,0.06);
+
+      margin-bottom: 25px;
+    }
+
+    .dashboard-card h2 {
+      margin-bottom: 20px;
+      color: #198754;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+
+      margin-bottom: 7px;
+
+      font-weight: bold;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+
+      width: 100%;
+
+      padding: 13px;
+
+      border: 1px solid #ddd;
+
+      border-radius: 6px;
+
+      font-size: 15px;
+
+      font-family: Arial;
+    }
+
+    .form-group textarea {
+      min-height: 180px;
+      resize: vertical;
+    }
+
+    .publish-btn {
+
+      background: #198754;
+
+      color: white;
+
+      border: none;
+
+      padding: 14px 25px;
+
+      border-radius: 6px;
+
+      font-size: 15px;
+
+      font-weight: bold;
+
+      cursor: pointer;
+    }
+
+    .publish-btn:hover {
+      background: #146c43;
+    }
+
+
+    /* =========================
+       NEWS TABLE
+    ========================= */
+
+    .news-table {
+      width: 100%;
+
+      border-collapse: collapse;
+    }
+
+    .news-table th,
+    .news-table td {
+
+      padding: 13px;
+
+      border-bottom: 1px solid #eee;
+
+      text-align: left;
+    }
+
+    .news-table th {
+      background: #f1f5f2;
+      color: #198754;
+    }
+
+    .edit-btn,
+    .delete-btn {
+
+      border: none;
+
+      padding: 7px 12px;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+      color: white;
+    }
+
+    .edit-btn {
+      background: #198754;
+    }
+
+    .delete-btn {
+      background: #dc3545;
+    }
+
+
+    /* =========================
+       MOBILE
+    ========================= */
+
+    .mobile-menu {
+      display: none;
+
+      background: #198754;
+
+      color: white;
+
+      border: none;
+
+      padding: 10px 15px;
+
+      font-size: 22px;
+
+      border-radius: 5px;
+    }
+
+
+    @media (max-width: 900px) {
+
+      .stats {
+        grid-template-columns:
+          repeat(2, 1fr);
+      }
+
+    }
+
+
+    @media (max-width: 700px) {
+
+      .sidebar {
+
+        transform: translateX(-100%);
+
+        transition: 0.3s;
+      }
+
+      .sidebar.open {
+
+        transform: translateX(0);
+      }
+
+      .main {
+
+        margin-left: 0;
+
+        padding: 15px;
+      }
+
+      .mobile-menu {
+
+        display: block;
+      }
+
+      .topbar {
+
+        gap: 15px;
+      }
+
+      .topbar h1 {
+
+        font-size: 19px;
+      }
+
+      .stats {
+
+        grid-template-columns: 1fr;
+      }
+
+      .dashboard-card {
+
+        padding: 20px;
+      }
+
+      .news-table {
+
+        display: block;
+
+        overflow-x: auto;
+
+        white-space: nowrap;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     SIDEBAR
+========================= -->
+
+<aside class="sidebar" id="sidebar">
+
+  <div class="admin-logo">
+
+    <h2>ADMIN PANEL</h2>
+
+    <p>
+      Hon. Timothy Ojomah
+    </p>
+
+  </div>
+
+
+  <a
+    href="#"
+    class="active">
+    🏠 Dashboard
+  </a>
+
+  <a href="#news">
+    📰 Manage News
+  </a>
+
+  <a href="#">
+    📸 Gallery
+  </a>
+
+  <a href="#">
+    🎥 Videos
+  </a>
+
+  <a href="#">
+    🚜 Projects
+  </a>
+
+  <a href="#">
+    👨‍🌾 Farmers
+  </a>
+
+  <a href="#">
+    👥 Team
+  </a>
+
+  <a href="#">
+    📧 Subscribers
+  </a>
+
+  <a href="#">
+    ⚙️ Settings
+  </a>
+
+  <a href="index.html">
+    🌐 View Website
+  </a>
+
+</aside>
+
+
+<!-- =========================
+     MAIN
+========================= -->
+
+<main class="main">
+
+
+  <!-- TOP BAR -->
+
+  <div class="topbar">
+
+    <button
+      class="mobile-menu"
+      onclick="toggleSidebar()">
+
+      ☰
+
+    </button>
+
+    <h1>
+      Admin Dashboard
+    </h1>
+
+    <div>
+
+      Welcome,
+      <span class="admin-name">
+        Administrator
+      </span>
+
+    </div>
+
+  </div>
+
+
+  <!-- =========================
+       STATISTICS
+  ========================= -->
+
+  <div class="stats">
+
+    <div class="stat-card">
+
+      <span>📰</span>
+
+      <h2>24</h2>
+
+      <p>
+        Published News
+      </p>
+
+    </div>
+
+
+    <div class="stat-card">
+
+      <span>📸</span>
+
+      <h2>86</h2>
+
+      <p>
+        Gallery Photos
+      </p>
+
+    </div>
+
+
+    <div class="stat-card">
+
+      <span>🎥</span>
+
+      <h2>15</h2>
+
+      <p>
+        Videos
+      </p>
+
+    </div>
+
+
+    <div class="stat-card">
+
+      <span>📧</span>
+
+      <h2>120</h2>
+
+      <p>
+        Subscribers
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <!-- =========================
+       ADD NEWS
+  ========================= -->
+
+  <section
+    class="dashboard-card"
+    id="news">
+
+    <h2>
+      Publish New News
+    </h2>
+
+
+    <form
+      id="newsForm">
+
+
+      <div class="form-group">
+
+        <label>
+          News Title
+        </label>
+
+        <input
+          type="text"
+          id="newsTitle"
+          placeholder="Enter news title"
+          required
+        >
+
+      </div>
+
+
+      <div class="form-group">
+
+        <label>
+          Category
+        </label>
+
+        <select id="newsCategory">
+
+          <option>
+            Agricultural Development
+          </option>
+
+          <option>
+            Farmer Support
+          </option>
+
+          <option>
+            Food Security
+          </option>
+
+          <option>
+            Events
+          </option>
+
+          <option>
+            Partnerships
+          </option>
+
+        </select>
+
+      </div>
+
+
+      <div class="form-group">
+
+        <label>
+          News Image
+        </label>
+
+        <input
+          type="file"
+          id="newsImage"
+          accept="image/*"
+        >
+
+      </div>
+
+
+      <div class="form-group">
+
+        <label>
+          News Content
+        </label>
+
+        <textarea
+          id="newsContent"
+          placeholder="Write the news here..."
+          required
+        ></textarea>
+
+      </div>
+
+
+      <button
+        type="submit"
+        class="publish-btn">
+
+        Publish News
+
+      </button>
+
+
+    </form>
+
+  </section>
+
+
+  <!-- =========================
+       EXISTING NEWS
+  ========================= -->
+
+  <section class="dashboard-card">
+
+    <h2>
+      Published News
+    </h2>
+
+
+    <table class="news-table">
+
+      <thead>
+
+        <tr>
+
+          <th>
+            Title
+          </th>
+
+          <th>
+            Category
+          </th>
+
+          <th>
+            Date
+          </th>
+
+          <th>
+            Action
+          </th>
+
+        </tr>
+
+      </thead>
+
+
+      <tbody id="newsList">
+
+        <tr>
+
+          <td>
+            Agricultural Development Programme
+          </td>
+
+          <td>
+            Agriculture
+          </td>
+
+          <td>
+            14 Aug 2026
+          </td>
+
+          <td>
+
+            <button
+              class="edit-btn"
+              onclick="editNews()">
+
+              Edit
+
+            </button>
+
+            <button
+              class="delete-btn"
+              onclick="deleteNews(this)">
+
+              Delete
+
+            </button>
+
+          </td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </section>
+
+
+</main>
+
+
+<script>
+
+/* =========================
+   MOBILE SIDEBAR
+========================= */
+
+function toggleSidebar() {
+
+  document
+    .getElementById("sidebar")
+    .classList
+    .toggle("open");
+
+}
+
+
+/* =========================
+   PUBLISH NEWS
+========================= */
+
+document
+  .getElementById("newsForm")
+  .addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const title =
+      document.getElementById("newsTitle").value;
+
+    const category =
+      document.getElementById("newsCategory").value;
+
+    const date =
+      new Date().toLocaleDateString(
+        "en-GB",
+        {
+          day: "2-digit",
+          month: "short",
+          year: "numeric"
+        }
+      );
+
+
+    const row =
+      document.createElement("tr");
+
+
+    row.innerHTML = `
+
+      <td>
+        ${title}
+      </td>
+
+      <td>
+        ${category}
+      </td>
+
+      <td>
+        ${date}
+      </td>
+
+      <td>
+
+        <button
+          class="edit-btn"
+          onclick="editNews()">
+
+          Edit
+
+        </button>
+
+        <button
+          class="delete-btn"
+          onclick="deleteNews(this)">
+
+          Delete
+
+        </button>
+
+      </td>
+
+    `;
+
+
+    document
+      .getElementById("newsList")
+      .prepend(row);
+
+
+    alert(
+      "News added successfully!"
+    );
+
+
+    document
+      .getElementById("newsForm")
+      .reset();
+
+  });
+
+
+/* =========================
+   DELETE NEWS
+========================= */
+
+function deleteNews(button) {
+
+  if (
+    confirm(
+      "Are you sure you want to delete this news?"
+    )
+  ) {
+
+    button
+      .closest("tr")
+      .remove();
+
+  }
+
+}
+
+
+/* =========================
+   EDIT NEWS
+========================= */
+
+function editNews() {
+
+  alert(
+    "Edit function will be connected to the database in the PHP version."
+  );
+
+}
+
+</script>
+
+</body>
+
+</html>
